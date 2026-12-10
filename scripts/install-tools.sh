@@ -18,7 +18,7 @@ set -euo pipefail
 # version as the Argo CD release that is deployed, or CI renders something
 # different from what gets applied.
 # renovate: datasource=github-releases depName=helm/helm
-HELM_VERSION=v4.3.2
+HELM_VERSION=v4.3.3
 # renovate: datasource=github-releases depName=kubernetes-sigs/kustomize extractVersion=^kustomize/(?<version>.+)$
 KUSTOMIZE_VERSION=v5.8.3
 # renovate: datasource=github-releases depName=yannh/kubeconform
