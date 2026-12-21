@@ -208,7 +208,7 @@ jobs:
             } >body.md
             body=body.md
           fi
-          if ! head -n 1 "$body" | grep -qxF -- "$MARKER"; then
+          if [[ $(head -n 1 "$body") != "$MARKER" ]]; then
             echo "comment.md does not start with the expected marker; refusing to post it." >&2
             exit 1
           fi
