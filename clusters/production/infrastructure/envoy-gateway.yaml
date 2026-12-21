@@ -11,7 +11,7 @@ spec:
     # OCI Helm chart: registry path without the oci:// scheme.
     - repoURL: docker.io/envoyproxy
       chart: gateway-helm
-      targetRevision: 1.10.0
+      targetRevision: 1.10.1
       helm:
         releaseName: envoy-gateway
         valueFiles:
@@ -24,7 +24,7 @@ spec:
     # as gateway-helm above.
     - repoURL: docker.io/envoyproxy
       chart: gateway-crds-helm
-      targetRevision: 1.10.0
+      targetRevision: 1.10.1
       helm:
         releaseName: envoy-gateway-crds
         valueFiles:
