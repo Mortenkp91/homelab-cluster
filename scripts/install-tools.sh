@@ -26,7 +26,7 @@ KUBECONFORM_VERSION=v0.8.0
 # renovate: datasource=github-releases depName=rhysd/actionlint
 ACTIONLINT_VERSION=v1.7.12
 # renovate: datasource=github-releases depName=koalaman/shellcheck
-SHELLCHECK_VERSION=v0.11.0
+SHELLCHECK_VERSION=v0.12.0
 # renovate: datasource=pypi depName=yamllint
 YAMLLINT_VERSION=1.38.0
 # renovate: datasource=pypi depName=pathspec
